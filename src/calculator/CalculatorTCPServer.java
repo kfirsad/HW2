@@ -48,7 +48,7 @@ public class CalculatorTCPServer {
 
 						if (!hasResult && (parts[0].equalsIgnoreCase("ANS") || parts[2].equalsIgnoreCase("ANS"))) {
 
-							out.println("`: No previous result");
+							out.println("Error: No previous result");
 							continue;
 						}
 
